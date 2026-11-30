@@ -286,10 +286,10 @@
   .title-frame-text .tft-box{
     display:inline-block;
     text-shadow:
-      0.7px 0.7px 0 #b5922b, -0.7px -0.7px 0 #b5922b,
-      0.7px -0.7px 0 #b5922b, -0.7px 0.7px 0 #b5922b,
-      0 0.7px 0 #b5922b, 0 -0.7px 0 #b5922b,
-      0.7px 0 0 #b5922b, -0.7px 0 0 #b5922b,
+      0.7px 0.7px 0 #a38327, -0.7px -0.7px 0 #a38327,
+      0.7px -0.7px 0 #a38327, -0.7px 0.7px 0 #a38327,
+      0 0.7px 0 #a38327, 0 -0.7px 0 #a38327,
+      0.7px 0 0 #a38327, -0.7px 0 0 #a38327,
       0 3px 9px rgba(96,108,56,0.20);
   }
 
