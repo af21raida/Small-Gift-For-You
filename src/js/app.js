@@ -727,7 +727,7 @@ function renderEnterCode(){
       state.loadError,
       state.retryCode ? el('button',{class:'retry',onclick:()=>loadLetter(state.retryCode),text:'Try again'}) : null
     ]) : el('div');
-  const box = el('div',{class:'home-card',style:'width:100%;max-width:380px;background:rgba(251,244,226,0.92);border:1.5px solid #a5bcd6;border-radius:12px;padding:26px 24px;box-shadow:0 12px 30px rgba(77,14,18,0.12);'},[
+  const box = el('div',{class:'home-card',style:'width:100%;max-width:380px;background:rgba(251,244,226,0.6);border:1.5px solid #a5bcd6;border-radius:12px;padding:26px 24px;box-shadow:0 12px 30px rgba(77,14,18,0.12);'},[
     el('h2',{text:'Enter your code'}),
     el('p',{text:'Paste the gift link (or the 20-character keepsake code) you received to unseal your gift.',style:'font-size:14px;margin-bottom:18px;'}),
     input, err,
