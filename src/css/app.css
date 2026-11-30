@@ -281,11 +281,16 @@
     text-shadow:0 1px 1px rgba(255,255,255,0.8), 0 2px 8px rgba(96,108,56,0.15);
     letter-spacing:.02em;
   }
-  /* golden outline drawn on the letters themselves (thin, not a box) */
+  /* thin golden border around each letter, painted behind the glyphs so
+     the olive fill stays sharp */
   .title-frame-text .tft-box{
     display:inline-block;
-    -webkit-text-stroke:1px var(--gold);
-    paint-order:stroke fill;
+    text-shadow:
+      1px 1px 0 #b5922b, -1px -1px 0 #b5922b,
+      1px -1px 0 #b5922b, -1px 1px 0 #b5922b,
+      0 1px 0 #b5922b, 0 -1px 0 #b5922b,
+      1px 0 0 #b5922b, -1px 0 0 #b5922b,
+      0 3px 9px rgba(96,108,56,0.20);
   }
 
   /* ---------- ENVELOPE (provided pictures) ---------- */
