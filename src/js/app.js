@@ -699,7 +699,7 @@ const HOME_TAGLINE = 'Write a personal letter, add one to ten songs, and send a 
 function renderHome(){
   const titleFrame = el('div',{class:'title-frame'});
   titleFrame.appendChild(pic('frame',{alt:'Decorative frame',cls:'title-frame-img',sizes:'(max-width:560px) 100vw, 520px',priority:'high'}));
-  titleFrame.appendChild(el('div',{class:'title-frame-text',text:'My Love For You'}));
+  titleFrame.appendChild(el('div',{class:'title-frame-text'},[el('span',{class:'tft-box',text:'My Love For You'})]));
   const card = el('div',{class:'home-card'},[
     titleFrame,
     el('p',{class:'home-tagline',text:HOME_TAGLINE}),
