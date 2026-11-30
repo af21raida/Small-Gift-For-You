@@ -1351,7 +1351,7 @@ function renderVinyl(){
   const controlsWrap = el('div',{style:'display:flex;flex-direction:column;align-items:center;width:100%;max-width:420px;'},[
     controls, progressWrap,
     el('div',{style:'display:flex;align-items:center;gap:8px;margin-top:10px;width:140px;'},[
-      el('span',{style:'font-size:12px;color:#ac6b73;font-weight:bold;','aria-hidden':'true',text:'🔊'}),
+      el('span',{class:'vol-icon','aria-hidden':'true'}),
       vol
     ])
   ]);
